@@ -1,0 +1,28 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.pt
+*.pth
+*.zip
+*.pdf
+*.pptx
+dataset/
+datasets/
+Dataset/
+Dental Cavity Dataset/
+x-ray teeth/
+uploads/
+patient_data/
+
+x-ray teeth
+
+backend/*.db
+backend/*.jpeg
+backend/*.jpg
+backend/*.png
